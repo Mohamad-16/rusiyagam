@@ -47,6 +47,7 @@
   .soft-icon { @apply flex h-11 w-11 items-center justify-center rounded-2xl bg-white/70 text-[#8f867d] shadow-[inset_1px_1px_3px_white,0_6px_14px_rgba(87,69,48,.06)] transition-transform hover:-translate-y-0.5; }
   .clay-shadow { box-shadow: inset 2px 2px 5px #ffffff, inset -4px -5px 8px rgba(133, 148, 126, .38), 0 8px 20px rgba(79, 95, 77, .12); }
   .clay-button { box-shadow: inset 2px 2px 4px #ffffff, inset -3px -4px 7px rgba(190, 177, 160, .45), 0 8px 15px rgba(71, 84, 69, .12); }
+  .glass-panel.mb-5 { display: none; }
 }
 
 @layer utilities {
