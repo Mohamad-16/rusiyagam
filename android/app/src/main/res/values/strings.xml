@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">RUSIYAGAM</string>
+    <string name="title_activity_main">RUSIYAGAM</string>
+    <string name="package_name">com.rusiyagam.cafe</string>
+    <string name="custom_url_scheme">com.rusiyagam.cafe</string>
+</resources>
